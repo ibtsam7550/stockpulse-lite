@@ -63,7 +63,7 @@ Ensemble (chosen on validation) has test MAE £170.71 against £181.7 for the na
 ![Product report](screenshots/report.png)
 ![Charts](screenshots/visuals.png)
 ![Prediction](screenshots/prediction.png)
-![AI Assistant]('screenshots/AI\Assistant.png')
+![AI Assistant](screenshots/AI%20Assistant.png)
 
 ## Limitations
 No category, cost, profit or stock fields. Data ends in December 2011 (partial month). One retailer only. AI coding assistants were used, as the course permits.
