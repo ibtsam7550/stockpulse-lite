@@ -2,7 +2,7 @@
 Tools and Techniques in Data Science · Dr. Muhammad Nadeem Majeed
 Muhammad Ibtsam ul Haq (MSDSF26M008) · Rimsha Mukhtiar (MSDSF26M002)
 
-**Live dashboard:** [LIVE URL](https://stockpulse-lite-1.onrender.com) · **Backend:** ADD-URL
+**Live dashboard:** [LIVE URL](https://stockpulse-lite-1.onrender.com) · **Backend:** [BACK-END URL](https://stockpulse-lite-c4ct.onrender.com)
 
 ## Problem and features
 A small retailer needs to know what sells, what is slowing down and what next month may bring. StockPulse offers sales KPIs with date and country filters, searchable tables, a product performance report (ABC grades, declining products, watchlist, CSV export), 16 Python charts, a revenue forecast with a range, a sell / no-sell classifier and an assistant that shows its sources.
