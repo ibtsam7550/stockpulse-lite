@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: stockpulse-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    healthCheckPath: /healthz
+    envVars:
+      - { key: GOOGLE_API_KEY, sync: false }
+      - { key: GEMINI_MODEL, value: gemini-3.5-flash-lite }
+      - { key: EMBED_MODEL, value: models/gemini-embedding-001 }
+      - { key: FRONTEND_URL, sync: false }
+  - type: web
+    name: stockpulse-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    envVars:
+      - { key: VITE_API_URL, sync: false }

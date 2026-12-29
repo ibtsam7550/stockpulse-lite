@@ -1,0 +1,5 @@
+kagglehub
+pytest
+httpx
+nbconvert
+ipykernel

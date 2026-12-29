@@ -1,0 +1,33 @@
+{
+  "raw_rows": 1067371,
+  "columns": [
+    "Invoice",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "Price",
+    "Customer ID",
+    "Country"
+  ],
+  "missing": {
+    "Invoice": 0,
+    "StockCode": 0,
+    "Description": 4382,
+    "Quantity": 0,
+    "InvoiceDate": 0,
+    "Price": 0,
+    "Customer ID": 243007,
+    "Country": 0
+  },
+  "removed_duplicates": 34335,
+  "returns_lines": 19104,
+  "returns_value_gbp": 1462050.61,
+  "removed_cancelled": 19104,
+  "removed_bad_qty_price": 6019,
+  "removed_non_product": 4699,
+  "removed_outliers": 8,
+  "clean_rows": 1003206,
+  "revenue_gbp": 19388852.2,
+  "last_date": "2011-12-09 12:50:00"
+}
